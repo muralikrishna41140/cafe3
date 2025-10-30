@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { AnimatePresence } from "framer-motion";
 import { LoadingScreen } from "@/components/LoadingScreen";
+import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
 import { Menu } from "@/components/Menu";
@@ -31,16 +32,33 @@ const Index = () => {
       </AnimatePresence>
 
       {!loading && (
-        <main className="relative">
-          <Hero />
-          <About />
-          <Menu />
-          <Experience />
-          <Gallery />
-          <VisitUs />
-          <Contact />
-          <Footer />
-        </main>
+        <>
+          <Navbar />
+          <main className="relative">
+            <div id="hero">
+              <Hero />
+            </div>
+            <div id="about">
+              <About />
+            </div>
+            <div id="menu">
+              <Menu />
+            </div>
+            <div id="experience">
+              <Experience />
+            </div>
+            <div id="gallery">
+              <Gallery />
+            </div>
+            <div id="visit-us">
+              <VisitUs />
+            </div>
+            <div id="contact">
+              <Contact />
+            </div>
+            <Footer />
+          </main>
+        </>
       )}
     </>
   );
